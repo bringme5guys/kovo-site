@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0C0D0F">
+<meta name="color-scheme" content="dark light">
+<!-- Thème Kovo appliqué avant le CSS et le premier rendu : sombre par défaut, clair si choisi (clé kovo-theme) -->
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('kovo-theme'); } catch (e) { /* stockage indisponible */ }
+    var clair = t === 'light', html = document.documentElement;
+    html.setAttribute('data-theme', clair ? 'light' : 'dark');
+    html.style.colorScheme = clair ? 'light' : 'dark';
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', clair ? '#F6F7F9' : '#0C0D0F');
+  })();
+</script>
+<title>Demander une démo — Kovo</title>
+<meta name="description" content="Demandez une démonstration de Signalz, Productize ou Promote, les outils Kovo pour les équipes produit, les marques et les enseignes qui lancent des produits.">
+<meta property="og:title" content="Demander une démo — Kovo">
+<meta property="og:description" content="Du marché repéré au produit lancé : trois outils reliés, où l'IA prépare et votre équipe décide.">
+<meta property="og:url" content="https://bekovo.com/demo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="canonical" href="https://bekovo.com/demo/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/" aria-label="Kovo, accueil">
+      <img class="only-dark" src="/assets/kovo-dark.svg" alt="" width="80" height="40">
+      <img class="only-light" src="/assets/kovo-light.svg" alt="" width="80" height="40">
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/#parcours">Le parcours</a>
+      <a href="/#relais">Le relais</a>
+      <a href="/#principes">Principes</a>
+      <a href="/#demo">Contact</a>
+    </nav>
+    <details class="switcher">
+      <summary>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+        <span class="switcher__txt">Applications</span>
+        <svg class="ic ic-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div class="switcher__menu">
+        <p class="mono switcher__label">APPLICATIONS KOVO</p>
+        <a class="t-signalz" href="https://signalz.fr" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Signalz</strong><small>signalz.fr</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+        <a class="t-productize" href="https://weproductize.ai" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Productize</strong><small>weproductize.ai</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+        <a class="t-promote" href="https://letspromote.eu" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Promote</strong><small>letspromote.eu</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+      </div>
+    </details>
+    <button class="iconbtn" type="button" id="theme-toggle" aria-label="Passer en thème clair">
+      <svg class="ic ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <svg class="ic ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    </button>
+    <a class="btn btn--primary" href="/demo/">Demander une démo</a>
+  </div>
+</header>
+
+<main id="contenu">
+  <section id="demo" class="section section--page">
+    <div class="wrap demo">
+      <div class="demo__intro">
+        <p class="mono eyebrow">KOVO / DEMANDE DE DÉMO</p>
+        <h1 class="page-title">Voir Kovo sur votre cas</h1>
+        <p class="hero__fr">Du marché repéré au produit lancé : l'IA prépare, votre équipe décide.</p>
+        <p>Dites-nous ce que vous lancez. Nous revenons vers vous pour une démonstration des outils qui vous concernent.</p>
+        <ul class="demo__list">
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Un ou plusieurs outils, selon votre besoin</li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Sur un marché ou un produit qui vous parle</li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Sans engagement</li>
+        </ul>
+        <p><a class="link" href="/#parcours">Voir le parcours en trois temps</a></p>
+        <div class="contact">
+          <p class="mono">CONTACT DIRECT</p>
+          <a class="link" href="mailto:hello@bekovo.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>hello@bekovo.com</a>
+        </div>
+      </div>
+
+      <div class="panel" id="demo-panel" data-source="bekovo.com/demo"><noscript><p>Le formulaire a besoin de JavaScript. Écrivez-nous directement à <a class="link" href="mailto:hello@bekovo.com">hello@bekovo.com</a>.</p></noscript></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img class="only-dark" src="/assets/kovo-dark.svg" alt="Kovo" width="80" height="40">
+        <img class="only-light" src="/assets/kovo-light.svg" alt="Kovo" width="80" height="40">
+        <p class="sig" lang="en">Everything works together.</p>
+        <p>Du marché repéré au produit lancé.</p>
+      </div>
+      <nav aria-labelledby="ft-outils">
+        <h2 id="ft-outils">Outils</h2>
+        <ul>
+          <li><a href="https://signalz.fr" target="_blank" rel="noopener">Signalz<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://weproductize.ai" target="_blank" rel="noopener">Productize<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://letspromote.eu" target="_blank" rel="noopener">Promote<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="ft-site">
+        <h2 id="ft-site">Kovo</h2>
+        <ul>
+          <li><a href="/#parcours">Le parcours</a></li>
+          <li><a href="/#relais">Le relais</a></li>
+          <li><a href="/#principes">Principes</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@bekovo.com">hello@bekovo.com</a></li>
+          <li><a href="/demo/">Demander une démo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="mono">© 2026 Kovo</p>
+      <p class="mono">SIGNALZ · PRODUCTIZE · PROMOTE</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
