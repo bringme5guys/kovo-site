@@ -61,7 +61,8 @@
     '<option value="Signalz">Signalz</option>',
     '<option value="Productize">Productize</option>',
     '<option value="Promote">Promote</option>',
-    '<option value="Les trois">Les trois</option>',
+    '<option value="Price Index">Price Index</option>',
+    '<option value="Plusieurs outils">Plusieurs outils</option>',
     '</select>',
     '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',
     '</div>',
@@ -82,6 +83,11 @@
     '</form>'
   ].join('');
   panel.innerHTML = FORM_HTML;
+  try {   // lien depuis un outil (ex. priceindex.fr/... -> /demo/?outil=price-index) : outil présélectionné
+    var o = new URLSearchParams(location.search).get('outil');
+    var OUTILS = { 'signalz': 'Signalz', 'productize': 'Productize', 'promote': 'Promote', 'price-index': 'Price Index' };
+    if (o && OUTILS[o]) document.getElementById('f-outil').value = OUTILS[o];
+  } catch (e) {}
   var form = document.getElementById('demo-form');
   var alertBox = document.getElementById('form-alert');
   var submit = document.getElementById('form-submit');

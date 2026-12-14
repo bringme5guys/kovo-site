@@ -3,9 +3,9 @@
   --bg:#0C0D0F;--sidebar:#111216;--surface:#16181D;--elevated:#1E2128;--border:#2B2F38;--border-strong:#3A3F4B;--hover:#252831;
   --grid:#16181D;--field-border:#6E7480;
   --text:#F5F5F7;--text-2:#B4B8C2;--muted:#8C929F;
-  --kovo:#FF693D;--signalz:#5DD8B0;--productize:#B49BFF;--promote:#FF9A45;
+  --kovo:#FF693D;--signalz:#5DD8B0;--productize:#B49BFF;--promote:#FF9A45;--priceindex:#79A7FF;
   /* Variantes « texte » : identiques en sombre, foncées en clair */
-  --kovo-t:#FF693D;--signalz-t:#5DD8B0;--productize-t:#B49BFF;--promote-t:#FF9A45;
+  --kovo-t:#FF693D;--signalz-t:#5DD8B0;--productize-t:#B49BFF;--promote-t:#FF9A45;--priceindex-t:#79A7FF;
   --success:#5DD8B0;--warning:#F0BA63;--error:#FF6B75;--info:#79A7FF;
   --on-accent:#0C0D0F;
   --shadow:0 12px 32px rgba(0,0,0,.45);
@@ -17,7 +17,7 @@
   --bg:#F6F7F9;--sidebar:#EEF0F3;--surface:#FFFFFF;--elevated:#FFFFFF;--border:#DDE0E6;--border-strong:#C5CAD3;--hover:#E9ECF0;
   --grid:#E6E9EE;--field-border:#868C98;
   --text:#0C0D0F;--text-2:#464B55;--muted:#5F6571;
-  --kovo-t:#B83D17;--signalz-t:#0D7A57;--productize-t:#6544D6;--promote-t:#A9530C;
+  --kovo-t:#B83D17;--signalz-t:#0D7A57;--productize-t:#6544D6;--promote-t:#A9530C;--priceindex-t:#2F5FC4;
   --success:#0C7D59;--warning:#9A6200;--error:#C42B37;--info:#2F64D6;
   --shadow:0 8px 24px rgba(12,13,15,.10);
   color-scheme:light;
@@ -41,6 +41,7 @@ p{color:var(--text-2);margin:0}
 .t-signalz{--a:var(--signalz);--a-t:var(--signalz-t)}
 .t-productize{--a:var(--productize);--a-t:var(--productize-t)}
 .t-promote{--a:var(--promote);--a-t:var(--promote-t)}
+.t-priceindex{--a:var(--priceindex);--a-t:var(--priceindex-t)}
 [data-theme="light"] .only-dark{display:none}
 :root:not([data-theme="light"]) .only-light{display:none}
 
@@ -269,3 +270,7 @@ h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.045em;font-w
 .prose{max-width:760px}
 .prose h2{font-size:22px;letter-spacing:-.02em;margin:40px 0 12px}
 .prose p{margin:0 0 14px;line-height:1.65}
+
+/* Price Index : nom en texte (pas encore de logotype vectorisé), même gabarit que les logotypes des autres outils */
+.wordmark-txt{display:inline-block;font:600 38px/44px var(--f-head);letter-spacing:-.02em;color:var(--text)}
+.wordmark-txt::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--priceindex-t);margin-left:4px;vertical-align:baseline}
