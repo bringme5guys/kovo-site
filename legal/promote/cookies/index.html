@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0C0D0F">
+<meta name="color-scheme" content="dark light">
+<!-- Thème Kovo appliqué avant le CSS et le premier rendu : sombre par défaut, clair si choisi (clé kovo-theme) -->
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('kovo-theme'); } catch (e) { /* stockage indisponible */ }
+    var clair = t === 'light', html = document.documentElement;
+    html.setAttribute('data-theme', clair ? 'light' : 'dark');
+    html.style.colorScheme = clair ? 'light' : 'dark';
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', clair ? '#F6F7F9' : '#0C0D0F');
+  })();
+</script>
+<title>Cookies Promote — Kovo</title>
+<meta name="description" content="Cookies et stockage local du service Promote (letspromote.eu).">
+<meta property="og:title" content="Cookies Promote — Kovo">
+<meta property="og:description" content="Cookies et stockage local du service Promote (letspromote.eu).">
+<meta property="og:url" content="https://bekovo.com/legal/promote/cookies/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="canonical" href="https://bekovo.com/legal/promote/cookies/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/" aria-label="Kovo, accueil">
+      <img class="only-dark" src="/assets/kovo-dark.svg" alt="" width="80" height="40">
+      <img class="only-light" src="/assets/kovo-light.svg" alt="" width="80" height="40">
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/#parcours">Le parcours</a>
+      <a href="/#relais">Le relais</a>
+      <a href="/#principes">Principes</a>
+      <a href="/#demo">Contact</a>
+    </nav>
+    <details class="switcher">
+      <summary>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+        <span class="switcher__txt">Applications</span>
+        <svg class="ic ic-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div class="switcher__menu">
+        <p class="mono switcher__label">APPLICATIONS KOVO</p>
+        <a class="t-signalz" href="https://signalz.fr" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Signalz</strong><small>signalz.fr</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+        <a class="t-productize" href="https://weproductize.ai" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Productize</strong><small>weproductize.ai</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+        <a class="t-promote" href="https://letspromote.eu" rel="noopener" target="_blank"><span class="dot"></span><span><strong>Promote</strong><small>letspromote.eu</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span class="sr"> (lien externe, nouvel onglet)</span></a>
+      </div>
+    </details>
+    <button class="iconbtn" type="button" id="theme-toggle" aria-label="Passer en thème clair">
+      <svg class="ic ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <svg class="ic ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    </button>
+    <a class="btn btn--primary" href="/demo/">Demander une démo</a>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="section section--page">
+    <div class="wrap prose legal">
+      <p class="mono eyebrow">KOVO / PROMOTE / COOKIES</p>
+      <h1 class="page-title">Cookies et stockage local — Promote</h1>
+      <p>Dernière mise à jour : 14 décembre 2026.</p><p>Promote n'utilise ni cookie publicitaire, ni mesure d'audience, ni partage avec des réseaux sociaux. Il dépose seulement les éléments strictement nécessaires au fonctionnement du service et à vos préférences d'affichage, qui ne demandent pas de consentement préalable (article 82 de la loi Informatique et Libertés).</p><h2>Ce qui est déposé</h2><div class="table-scroll"><table class="legal-table"><thead><tr><th>Nom</th><th>Type</th><th>Rôle</th><th>Durée</th></tr></thead><tbody><tr><td><code>session de connexion</code></td><td>stockage local</td><td>jeton de connexion du service d'authentification</td><td>jusqu'à la déconnexion</td></tr><tr><td><code>kovo-theme</code></td><td>stockage local</td><td>votre choix de thème clair ou sombre</td><td>jusqu'à ce que vous l'effaciez</td></tr></tbody></table></div><h2>Polices de caractères</h2><p>Les polices sont chargées depuis un service de polices en ligne, qui reçoit à cette occasion l'adresse IP de votre navigateur. Aucun cookie n'est déposé par ce service.</p><h2>Gérer ces éléments</h2><p>Vous pouvez les effacer à tout moment depuis les réglages de votre navigateur. Effacer la session vous déconnecte ; effacer la préférence de thème rétablit l'affichage par défaut.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img class="only-dark" src="/assets/kovo-dark.svg" alt="Kovo" width="80" height="40">
+        <img class="only-light" src="/assets/kovo-light.svg" alt="Kovo" width="80" height="40">
+        <p class="sig" lang="en">Everything works together.</p>
+        <p>Du marché repéré au produit lancé.</p>
+      </div>
+      <nav aria-labelledby="ft-outils">
+        <h2 id="ft-outils">Outils</h2>
+        <ul>
+          <li><a href="https://signalz.fr" target="_blank" rel="noopener">Signalz<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://weproductize.ai" target="_blank" rel="noopener">Productize<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://letspromote.eu" target="_blank" rel="noopener">Promote<span class="sr"> (lien externe, nouvel onglet)</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="ft-site">
+        <h2 id="ft-site">Kovo</h2>
+        <ul>
+          <li><a href="/#parcours">Le parcours</a></li>
+          <li><a href="/#relais">Le relais</a></li>
+          <li><a href="/#principes">Principes</a></li>
+          <li><a href="/confidentialite/">Confidentialité</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@bekovo.com">hello@bekovo.com</a></li>
+          <li><a href="/contact/">Nous écrire</a></li>
+          <li><a href="/demo/">Demander une démo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="mono">© 2026 Kovo</p>
+      <p class="mono">SIGNALZ · PRODUCTIZE · PROMOTE</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

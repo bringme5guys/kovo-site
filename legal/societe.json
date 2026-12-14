@@ -1,0 +1,14 @@
+{
+  "_lisez_moi": "Informations de la société qui édite et vend les outils Kovo. Tant qu'un champ vaut null, les pages légales l'affichent « à compléter » et ne sont pas indexées. Remplir, puis lancer : python3 legal/build.py",
+  "raison_sociale": null,
+  "forme": null,
+  "capital": null,
+  "siren": null,
+  "rcs_ville": null,
+  "tva": null,
+  "adresse": null,
+  "directeur_publication": null,
+  "tribunal": null,
+  "email": "hello@bekovo.com",
+  "mise_a_jour": "14 décembre 2026"
+}
